@@ -8,21 +8,7 @@ ProcureMate used computer vision to help businesses track what was added to or r
 
 [Original desktop releases for macOS and Windows](https://github.com/ProcureMateLLC/procuremate-releases/releases)
 
-These are screenshots of the actual application from October 2026 quality-assurance builds. The screenshots use test accounts and synthetic shelf footage, not customer data. The live service is currently paused, so the screenshots and historical releases are evidence of what we built, not a promise that the hosted service is still available.
-
-### Monitoring and review
-
-The home screen shows camera status, monitoring interruptions, and proposed inventory changes. Staff can open a camera view and see an event flagged for review.
-
-| Camera overview | Full camera view |
-| --- | --- |
-| ![Actual camera overview](actual-home-camera-grid.png) | ![Actual camera detail with a pending review](actual-camera-detail.png) |
-
-### Desktop and mobile interface
-
-| Login | Mobile home |
-| --- | --- |
-| ![Actual ProcureMate login](actual-login.png) | ![Actual mobile home](actual-mobile-home.png) |
+The hosted service is currently paused. The historical releases are preserved as evidence of the original product.
 
 ## My contribution
 
@@ -34,4 +20,4 @@ We secured and onboarded our first paying customer.
 
 ## Scope
 
-This portfolio contains product screenshots and a case study. The company's original source code, internal notes, customer records, and credentials are not included.
+This portfolio contains a founder case study and links to original desktop releases. The company's original source code, internal notes, customer records, and credentials are not included.
