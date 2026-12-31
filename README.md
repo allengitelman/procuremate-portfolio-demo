@@ -8,7 +8,7 @@ ProcureMate used computer vision to help businesses track what was added to or r
 
 **[Try the interactive demo](https://allengitelman.github.io/procuremate-portfolio-demo/)**
 
-This browser demo runs selected components and inventory logic from the original application. Explore the inventory dashboard, confirm a replayed detection, adjust quantities, review replenishment suggestions and inspect the change ledger. Changes persist locally in your browser. It uses sample inventory and recorded detection events, not live camera inference, production AI services, or real purchasing.
+This browser demo runs selected components and inventory logic from the original application. Explore the original camera dashboard, confirm a replayed detection, adjust quantities, compare sample supplier offers, create a simulated order, receive it into inventory, and inspect the activity ledger. Sample prices, suppliers, orders and seeded history are clearly labeled. Changes persist locally in your browser. It uses sample inventory and recorded detection events, not live camera inference, production AI services, or real purchasing.
 
 [Original desktop releases for macOS and Windows](https://github.com/ProcureMateLLC/procuremate-releases/releases)
 
@@ -25,3 +25,4 @@ We secured and onboarded our first paying customer.
 ## Scope
 
 The demo is a compiled browser-only build; the private production repository, server source, internal notes, customer records, and credentials remain private.
+
