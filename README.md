@@ -1,39 +1,37 @@
-# ProcureMate — inventory workflow portfolio demo
+# ProcureMate | AI inventory management
 
-**Allen Gitelman · Cofounder & CEO, product discovery and AI operations (2025–2026)**
+**Allen Gitelman — Cofounder & CEO (2025–2026)**
 
-This is a standalone, independently written portfolio demonstration inspired by a real workflow we developed at ProcureMate. It is **not** the production product, its source code, a trained model, or a live customer system. All inventory, timestamps and example detections in the interactive demo are fictional. No accounts, APIs, network requests or credentials are required.
+ProcureMate used computer vision to help businesses track what was added to or removed from shelves without requiring staff to record every movement by hand.
 
-## The problem
+## The product
 
-I spoke with more than 250 doctors and dentists about how practices managed inventory. We wanted to reduce manual counting and supply management without asking clinical staff to record every shelf movement. Our team secured and onboarded its first paying customer for the inventory product.
+[Original desktop releases for macOS and Windows](https://github.com/ProcureMateLLC/procuremate-releases/releases)
+
+These are screenshots of the actual application from October 2026 quality-assurance builds. The screenshots use test accounts and synthetic shelf footage, not customer data. The live service is currently paused, so the screenshots and historical releases are evidence of what we built, not a promise that the hosted service is still available.
+
+### Monitoring and review
+
+The home screen shows camera status, monitoring interruptions, and proposed inventory changes. Staff can open a camera view and see an event flagged for review.
+
+| Camera overview | Full camera view |
+| --- | --- |
+| ![Actual camera overview](actual-home-camera-grid.png) | ![Actual camera detail with a pending review](actual-camera-detail.png) |
+
+### Desktop and mobile interface
+
+| Login | Mobile home |
+| --- | --- |
+| ![Actual ProcureMate login](actual-login.png) | ![Actual mobile home](actual-mobile-home.png) |
 
 ## My contribution
 
-I owned customer discovery, product direction, and the feedback loop between users and engineering. I worked with our CTO on the inventory workflow and with our CIO on evaluating computer vision approaches, including pose estimation and palm detection. Engineering built the models and system; I captured test footage, tried the workflow, reported missed events and misidentified items, and helped refine requirements. The feedback led us to introduce cropping so the recognition step examined the relevant region. We tested human review of proposed inventory changes.
+I led customer discovery, product direction, sales, and onboarding. I personally spoke with over 250 doctors and dentists to understand how stockouts, overordering, and manual counting affected their businesses. I worked with our CTO on the inventory workflow and with our CIO to evaluate computer vision models. Our engineering team built the software; I recorded test footage, tried pose estimation and palm detection models, and reported missed events and incorrectly identified items. That feedback helped improve how the system cropped footage before identifying items.
 
-## Try the demo
+In a controlled October 12 test, a single item was removed and returned. Inventory changed from 1 to 0 to 1, with one ledger entry per movement. The test demonstrated the review-to-inventory workflow for one SKU, not accuracy or reliability at production scale.
 
-Open `index.html` in a browser, or serve this directory with `python3 -m http.server 8000` and open `http://localhost:8000`.
+We secured and onboarded our first paying customer.
 
-1. Pick a synthetic shelf event: a removal, a return, or an ambiguous detection.
-2. Review the simulated item and count proposal, and correct or reject it if needed.
-3. Observe the inventory and audit ledger. Replaying a processed event cannot change stock a second time.
-4. Reset to the original synthetic inventory at any time.
+## Scope
 
-The demo models a product design decision: uncertain AI output should not silently alter operational records. It intentionally uses deterministic, illustrative predictions, not real image inference.
-
-## What this demonstrates
-
-- Translating real-world user workflows into product requirements.
-- Establishing test cases for missed events, wrong items and duplicate events.
-- Designing a review loop where users can correct or reject suggested inventory changes.
-- Distinguishing a controlled example from evidence of production performance. No real-world accuracy, uptime, customer metrics or savings are represented by this demo.
-
-## Running the checks
-
-`node --test model.test.js`
-
-## Publication boundary
-
-This repository contains only original portfolio demonstration code and a description of my contribution. It does not contain ProcureMate's production source, commit history, customer records, footage, proprietary model implementation, internal notes, API keys or configuration. The original company repository stays private. No license to the company's IP is granted or implied.
+This portfolio contains product screenshots and a case study. The company's original source code, internal notes, customer records, and credentials are not included.
